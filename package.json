@@ -1,0 +1,23 @@
+{
+  "name": "funnel-kit",
+  "version": "0.1.0",
+  "description": "極簡第一方轉換漏斗分析 — 零依賴(只用 better-sqlite3)、自帶 SQLite、track/funnel/stats/topMeta。不用 Postgres、不會被平台封、資料在你手上。",
+  "main": "index.js",
+  "scripts": {
+    "example": "node example.js"
+  },
+  "keywords": [
+    "analytics",
+    "funnel",
+    "conversion",
+    "sqlite",
+    "self-hosted",
+    "privacy",
+    "first-party"
+  ],
+  "author": "Jeffrey0117",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.0.0"
+  }
+}
