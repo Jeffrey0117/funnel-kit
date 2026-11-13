@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.svg" width="96" height="96" alt="funnel-kit logo">
+</p>
+
 # funnel-kit 📊
 
 **極簡第一方轉換漏斗分析。** 一個檔、一個 SQLite、零依賴（只用 `better-sqlite3`）。
